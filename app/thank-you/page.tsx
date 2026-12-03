@@ -32,7 +32,7 @@ export default function ThankYouPage() {
           <div className="mt-10 overflow-hidden rounded-[2rem] border border-deep-green/10 bg-black shadow-panel">
             <iframe
               className="aspect-video w-full"
-              src="https://www.youtube-nocookie.com/embed/i7D4TJWzAWs?rel=0"
+              src="https://www.youtube-nocookie.com/embed/3voH7uQw5D0?rel=0"
               title="Facility audit introduction video"
               loading="lazy"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
