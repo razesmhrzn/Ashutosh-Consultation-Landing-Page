@@ -1,7 +1,7 @@
 import "server-only";
 import type { LeadFormData } from "@/lib/lead";
 
-const formId = "6afc575f2272aedd4bc5a3d8";
+const formId = "6b1172159ed60961c1880f9a";
 const submitUrl = `https://form.flodesk.com/forms/${formId}/submit`;
 
 export type FlodeskVerification = {
